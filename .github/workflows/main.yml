@@ -17,7 +17,7 @@ jobs:
           # extended: true
 
       - name: build
-        run: hugo --minify
+        run: hugo --minify --cleanDestinationDir
 
       - name: deploy to AWS S3
         uses: jakejarvis/s3-sync-action@master
